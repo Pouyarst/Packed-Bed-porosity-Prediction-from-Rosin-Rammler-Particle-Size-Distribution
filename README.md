@@ -1,1 +1,0 @@
-# Packed-Bed-porosity-Prediction-from-Rosin-Rammler-Particle-Size-Distribution
