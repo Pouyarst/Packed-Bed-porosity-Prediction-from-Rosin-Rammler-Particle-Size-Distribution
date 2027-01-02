@@ -57,9 +57,6 @@ The regression writes its predictions to the model workbook. The plotting script
 
 The Blender script requires Blender's Python environment, NumPy, pandas and openpyxl. It uses the original Windows output paths, which must be configured for the local machine. It clears the current Blender scene, so use a separate empty session.
 
-### Notes on the archived files
-
-All three Python scripts and both Excel workbooks are unchanged. The regression excludes the row at $k=2.2$ due to an anomalous value in one realization. At $k=12$, the workbook contains only one realization. The plotting script adjusts the endpoints for visualization. The archived simulation script uses the maximum sphere-centre height, whereas the paper defines effective bed height in Eq. (2); its parameter sweep also starts at 2 rather than 2.2. These files are retained as originally written.
 
 ## Reference
 
